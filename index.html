@@ -1,0 +1,2098 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>곱셈 공식 & 인수분해 암기장</title>
+  
+  <style>
+*, ::before, ::after {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+
+::backdrop {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+
+/*
+! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com
+*/
+
+/*
+1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
+2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)
+*/
+
+*,
+::before,
+::after {
+  box-sizing: border-box;
+  /* 1 */
+  border-width: 0;
+  /* 2 */
+  border-style: solid;
+  /* 2 */
+  border-color: #e5e7eb;
+  /* 2 */
+}
+
+::before,
+::after {
+  --tw-content: '';
+}
+
+/*
+1. Use a consistent sensible line-height in all browsers.
+2. Prevent adjustments of font size after orientation changes in iOS.
+3. Use a more readable tab size.
+4. Use the user's configured `sans` font-family by default.
+5. Use the user's configured `sans` font-feature-settings by default.
+6. Use the user's configured `sans` font-variation-settings by default.
+7. Disable tap highlights on iOS
+*/
+
+html,
+:host {
+  line-height: 1.5;
+  /* 1 */
+  -webkit-text-size-adjust: 100%;
+  /* 2 */
+  -moz-tab-size: 4;
+  /* 3 */
+  -o-tab-size: 4;
+     tab-size: 4;
+  /* 3 */
+  font-family: Inter, Noto Sans KR, sans-serif;
+  /* 4 */
+  font-feature-settings: normal;
+  /* 5 */
+  font-variation-settings: normal;
+  /* 6 */
+  -webkit-tap-highlight-color: transparent;
+  /* 7 */
+}
+
+/*
+1. Remove the margin in all browsers.
+2. Inherit line-height from `html` so users can set them as a class directly on the `html` element.
+*/
+
+body {
+  margin: 0;
+  /* 1 */
+  line-height: inherit;
+  /* 2 */
+}
+
+/*
+1. Add the correct height in Firefox.
+2. Correct the inheritance of border color in Firefox. (https://bugzilla.mozilla.org/show_bug.cgi?id=190655)
+3. Ensure horizontal rules are visible by default.
+*/
+
+hr {
+  height: 0;
+  /* 1 */
+  color: inherit;
+  /* 2 */
+  border-top-width: 1px;
+  /* 3 */
+}
+
+/*
+Add the correct text decoration in Chrome, Edge, and Safari.
+*/
+
+abbr:where([title]) {
+  -webkit-text-decoration: underline dotted;
+          text-decoration: underline dotted;
+}
+
+/*
+Remove the default font size and weight for headings.
+*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+/*
+Reset links to optimize for opt-in styling instead of opt-out.
+*/
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+/*
+Add the correct font weight in Edge and Safari.
+*/
+
+b,
+strong {
+  font-weight: bolder;
+}
+
+/*
+1. Use the user's configured `mono` font-family by default.
+2. Use the user's configured `mono` font-feature-settings by default.
+3. Use the user's configured `mono` font-variation-settings by default.
+4. Correct the odd `em` font sizing in all browsers.
+*/
+
+code,
+kbd,
+samp,
+pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  /* 1 */
+  font-feature-settings: normal;
+  /* 2 */
+  font-variation-settings: normal;
+  /* 3 */
+  font-size: 1em;
+  /* 4 */
+}
+
+/*
+Add the correct font size in all browsers.
+*/
+
+small {
+  font-size: 80%;
+}
+
+/*
+Prevent `sub` and `sup` elements from affecting the line height in all browsers.
+*/
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/*
+1. Remove text indentation from table contents in Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=999088, https://bugs.webkit.org/show_bug.cgi?id=201297)
+2. Correct table border color inheritance in all Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=935729, https://bugs.webkit.org/show_bug.cgi?id=195016)
+3. Remove gaps between table borders by default.
+*/
+
+table {
+  text-indent: 0;
+  /* 1 */
+  border-color: inherit;
+  /* 2 */
+  border-collapse: collapse;
+  /* 3 */
+}
+
+/*
+1. Change the font styles in all browsers.
+2. Remove the margin in Firefox and Safari.
+3. Remove default padding in all browsers.
+*/
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit;
+  /* 1 */
+  font-feature-settings: inherit;
+  /* 1 */
+  font-variation-settings: inherit;
+  /* 1 */
+  font-size: 100%;
+  /* 1 */
+  font-weight: inherit;
+  /* 1 */
+  line-height: inherit;
+  /* 1 */
+  letter-spacing: inherit;
+  /* 1 */
+  color: inherit;
+  /* 1 */
+  margin: 0;
+  /* 2 */
+  padding: 0;
+  /* 3 */
+}
+
+/*
+Remove the inheritance of text transform in Edge and Firefox.
+*/
+
+button,
+select {
+  text-transform: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Remove default button styles.
+*/
+
+button,
+input:where([type='button']),
+input:where([type='reset']),
+input:where([type='submit']) {
+  -webkit-appearance: button;
+  /* 1 */
+  background-color: transparent;
+  /* 2 */
+  background-image: none;
+  /* 2 */
+}
+
+/*
+Use the modern Firefox focus style for all focusable elements.
+*/
+
+:-moz-focusring {
+  outline: auto;
+}
+
+/*
+Remove the additional `:invalid` styles in Firefox. (https://github.com/mozilla/gecko-dev/blob/2f9eacd9d3d995c937b4251a5557d95d494c9be1/layout/style/res/forms.css#L728-L737)
+*/
+
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+
+/*
+Add the correct vertical alignment in Chrome and Firefox.
+*/
+
+progress {
+  vertical-align: baseline;
+}
+
+/*
+Correct the cursor style of increment and decrement buttons in Safari.
+*/
+
+::-webkit-inner-spin-button,
+::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/*
+1. Correct the odd appearance in Chrome and Safari.
+2. Correct the outline style in Safari.
+*/
+
+[type='search'] {
+  -webkit-appearance: textfield;
+  /* 1 */
+  outline-offset: -2px;
+  /* 2 */
+}
+
+/*
+Remove the inner padding in Chrome and Safari on macOS.
+*/
+
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Change font properties to `inherit` in Safari.
+*/
+
+::-webkit-file-upload-button {
+  -webkit-appearance: button;
+  /* 1 */
+  font: inherit;
+  /* 2 */
+}
+
+/*
+Add the correct display in Chrome and Safari.
+*/
+
+summary {
+  display: list-item;
+}
+
+/*
+Removes the default spacing and border for appropriate elements.
+*/
+
+blockquote,
+dl,
+dd,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+hr,
+figure,
+p,
+pre {
+  margin: 0;
+}
+
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+legend {
+  padding: 0;
+}
+
+ol,
+ul,
+menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/*
+Reset default styling for dialogs.
+*/
+
+dialog {
+  padding: 0;
+}
+
+/*
+Prevent resizing textareas horizontally by default.
+*/
+
+textarea {
+  resize: vertical;
+}
+
+/*
+1. Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)
+2. Set the default placeholder color to the user's configured gray 400 color.
+*/
+
+input::-moz-placeholder, textarea::-moz-placeholder {
+  opacity: 1;
+  /* 1 */
+  color: #9ca3af;
+  /* 2 */
+}
+
+input::placeholder,
+textarea::placeholder {
+  opacity: 1;
+  /* 1 */
+  color: #9ca3af;
+  /* 2 */
+}
+
+/*
+Set the default cursor for buttons.
+*/
+
+button,
+[role="button"] {
+  cursor: pointer;
+}
+
+/*
+Make sure disabled buttons don't get the pointer cursor.
+*/
+
+:disabled {
+  cursor: default;
+}
+
+/*
+1. Make replaced elements `display: block` by default. (https://github.com/mozdevs/cssremedy/issues/14)
+2. Add `vertical-align: middle` to align replaced elements more sensibly by default. (https://github.com/jensimmons/cssremedy/issues/14#issuecomment-634934210)
+   This can trigger a poorly considered lint error in some tools but is included by design.
+*/
+
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+  display: block;
+  /* 1 */
+  vertical-align: middle;
+  /* 2 */
+}
+
+/*
+Constrain images and videos to the parent width and preserve their intrinsic aspect ratio. (https://github.com/mozdevs/cssremedy/issues/14)
+*/
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Make elements with the HTML hidden attribute stay hidden by default */
+
+[hidden]:where(:not([hidden="until-found"])) {
+  display: none;
+}
+
+.container {
+  width: 100%;
+}
+
+@media (min-width: 640px) {
+  .container {
+    max-width: 640px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 768px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    max-width: 1024px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container {
+    max-width: 1280px;
+  }
+}
+
+@media (min-width: 1536px) {
+  .container {
+    max-width: 1536px;
+  }
+}
+
+.fixed {
+  position: fixed;
+}
+
+.inset-0 {
+  inset: 0px;
+}
+
+.z-50 {
+  z-index: 50;
+}
+
+.mx-1 {
+  margin-left: 0.25rem;
+  margin-right: 0.25rem;
+}
+
+.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.my-6 {
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.mb-2 {
+  margin-bottom: 0.5rem;
+}
+
+.mb-3 {
+  margin-bottom: 0.75rem;
+}
+
+.mb-5 {
+  margin-bottom: 1.25rem;
+}
+
+.mt-0\.5 {
+  margin-top: 0.125rem;
+}
+
+.mt-1 {
+  margin-top: 0.25rem;
+}
+
+.mt-10 {
+  margin-top: 2.5rem;
+}
+
+.mt-2\.5 {
+  margin-top: 0.625rem;
+}
+
+.mt-3 {
+  margin-top: 0.75rem;
+}
+
+.mt-4 {
+  margin-top: 1rem;
+}
+
+.mt-5 {
+  margin-top: 1.25rem;
+}
+
+.mt-8 {
+  margin-top: 2rem;
+}
+
+.flex {
+  display: flex;
+}
+
+.grid {
+  display: grid;
+}
+
+.hidden {
+  display: none;
+}
+
+.h-2\.5 {
+  height: 0.625rem;
+}
+
+.h-full {
+  height: 100%;
+}
+
+.min-h-\[290px\] {
+  min-height: 290px;
+}
+
+.min-h-screen {
+  min-height: 100vh;
+}
+
+.w-full {
+  width: 100%;
+}
+
+.max-w-3xl {
+  max-width: 48rem;
+}
+
+.max-w-sm {
+  max-width: 24rem;
+}
+
+.shrink-0 {
+  flex-shrink: 0;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.select-none {
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
+}
+
+.grid-cols-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.items-start {
+  align-items: flex-start;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.gap-1\.5 {
+  gap: 0.375rem;
+}
+
+.gap-2 {
+  gap: 0.5rem;
+}
+
+.gap-3 {
+  gap: 0.75rem;
+}
+
+.space-y-3 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(0.75rem * var(--tw-space-y-reverse));
+}
+
+.overflow-hidden {
+  overflow: hidden;
+}
+
+.overflow-x-auto {
+  overflow-x: auto;
+}
+
+.break-words {
+  overflow-wrap: break-word;
+}
+
+.rounded {
+  border-radius: 0.25rem;
+}
+
+.rounded-2xl {
+  border-radius: 1rem;
+}
+
+.rounded-full {
+  border-radius: 9999px;
+}
+
+.rounded-lg {
+  border-radius: 0.5rem;
+}
+
+.rounded-md {
+  border-radius: 0.375rem;
+}
+
+.rounded-xl {
+  border-radius: 0.75rem;
+}
+
+.border {
+  border-width: 1px;
+}
+
+.border-2 {
+  border-width: 2px;
+}
+
+.border-b {
+  border-bottom-width: 1px;
+}
+
+.border-b-2 {
+  border-bottom-width: 2px;
+}
+
+.border-t {
+  border-top-width: 1px;
+}
+
+.border-t-2 {
+  border-top-width: 2px;
+}
+
+.border-dashed {
+  border-style: dashed;
+}
+
+.border-black {
+  --tw-border-opacity: 1;
+  border-color: rgb(0 0 0 / var(--tw-border-opacity, 1));
+}
+
+.border-zinc-300 {
+  --tw-border-opacity: 1;
+  border-color: rgb(212 212 216 / var(--tw-border-opacity, 1));
+}
+
+.bg-black {
+  --tw-bg-opacity: 1;
+  background-color: rgb(0 0 0 / var(--tw-bg-opacity, 1));
+}
+
+.bg-black\/60 {
+  background-color: rgb(0 0 0 / 0.6);
+}
+
+.bg-white {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
+}
+
+.bg-zinc-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(244 244 245 / var(--tw-bg-opacity, 1));
+}
+
+.bg-zinc-200 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(228 228 231 / var(--tw-bg-opacity, 1));
+}
+
+.p-3 {
+  padding: 0.75rem;
+}
+
+.p-3\.5 {
+  padding: 0.875rem;
+}
+
+.p-4 {
+  padding: 1rem;
+}
+
+.p-5 {
+  padding: 1.25rem;
+}
+
+.p-6 {
+  padding: 1.5rem;
+}
+
+.p-8 {
+  padding: 2rem;
+}
+
+.px-1\.5 {
+  padding-left: 0.375rem;
+  padding-right: 0.375rem;
+}
+
+.px-2 {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
+
+.px-2\.5 {
+  padding-left: 0.625rem;
+  padding-right: 0.625rem;
+}
+
+.px-3 {
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}
+
+.px-3\.5 {
+  padding-left: 0.875rem;
+  padding-right: 0.875rem;
+}
+
+.px-4 {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.py-0\.5 {
+  padding-top: 0.125rem;
+  padding-bottom: 0.125rem;
+}
+
+.py-1 {
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}
+
+.py-1\.5 {
+  padding-top: 0.375rem;
+  padding-bottom: 0.375rem;
+}
+
+.py-2 {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.py-2\.5 {
+  padding-top: 0.625rem;
+  padding-bottom: 0.625rem;
+}
+
+.py-3 {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+.py-3\.5 {
+  padding-top: 0.875rem;
+  padding-bottom: 0.875rem;
+}
+
+.py-5 {
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem;
+}
+
+.pb-1 {
+  padding-bottom: 0.25rem;
+}
+
+.pb-16 {
+  padding-bottom: 4rem;
+}
+
+.pb-4 {
+  padding-bottom: 1rem;
+}
+
+.pt-2 {
+  padding-top: 0.5rem;
+}
+
+.pt-4 {
+  padding-top: 1rem;
+}
+
+.pt-5 {
+  padding-top: 1.25rem;
+}
+
+.text-left {
+  text-align: left;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-2xl {
+  font-size: 1.5rem;
+  line-height: 2rem;
+}
+
+.text-\[10px\] {
+  font-size: 10px;
+}
+
+.text-\[11px\] {
+  font-size: 11px;
+}
+
+.text-base {
+  font-size: 1rem;
+  line-height: 1.5rem;
+}
+
+.text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}
+
+.text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+}
+
+.text-xl {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+
+.text-xs {
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+
+.font-black {
+  font-weight: 900;
+}
+
+.font-bold {
+  font-weight: 700;
+}
+
+.font-medium {
+  font-weight: 500;
+}
+
+.font-semibold {
+  font-weight: 600;
+}
+
+.uppercase {
+  text-transform: uppercase;
+}
+
+.leading-relaxed {
+  line-height: 1.625;
+}
+
+.leading-snug {
+  line-height: 1.375;
+}
+
+.tracking-tight {
+  letter-spacing: -0.025em;
+}
+
+.tracking-wider {
+  letter-spacing: 0.05em;
+}
+
+.text-black {
+  --tw-text-opacity: 1;
+  color: rgb(0 0 0 / var(--tw-text-opacity, 1));
+}
+
+.text-white {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}
+
+.text-zinc-400 {
+  --tw-text-opacity: 1;
+  color: rgb(161 161 170 / var(--tw-text-opacity, 1));
+}
+
+.text-zinc-500 {
+  --tw-text-opacity: 1;
+  color: rgb(113 113 122 / var(--tw-text-opacity, 1));
+}
+
+.text-zinc-600 {
+  --tw-text-opacity: 1;
+  color: rgb(82 82 91 / var(--tw-text-opacity, 1));
+}
+
+.text-zinc-700 {
+  --tw-text-opacity: 1;
+  color: rgb(63 63 70 / var(--tw-text-opacity, 1));
+}
+
+.underline {
+  text-decoration-line: underline;
+}
+
+.opacity-75 {
+  opacity: 0.75;
+}
+
+.shadow-sm {
+  --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+.filter {
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
+
+.transition {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-backdrop-filter;
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-backdrop-filter;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+.transition-all {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+.transition-colors {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+.transition-transform {
+  transition-property: transform;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms;
+}
+
+.duration-200 {
+  transition-duration: 200ms;
+}
+
+.duration-300 {
+  transition-duration: 300ms;
+}
+
+.selection\:bg-black *::-moz-selection {
+  --tw-bg-opacity: 1;
+  background-color: rgb(0 0 0 / var(--tw-bg-opacity, 1));
+}
+
+.selection\:bg-black *::selection {
+  --tw-bg-opacity: 1;
+  background-color: rgb(0 0 0 / var(--tw-bg-opacity, 1));
+}
+
+.selection\:text-white *::-moz-selection {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}
+
+.selection\:text-white *::selection {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}
+
+.selection\:bg-black::-moz-selection {
+  --tw-bg-opacity: 1;
+  background-color: rgb(0 0 0 / var(--tw-bg-opacity, 1));
+}
+
+.selection\:bg-black::selection {
+  --tw-bg-opacity: 1;
+  background-color: rgb(0 0 0 / var(--tw-bg-opacity, 1));
+}
+
+.selection\:text-white::-moz-selection {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}
+
+.selection\:text-white::selection {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}
+
+.hover\:text-black:hover {
+  --tw-text-opacity: 1;
+  color: rgb(0 0 0 / var(--tw-text-opacity, 1));
+}
+
+.active\:scale-95:active {
+  --tw-scale-x: .95;
+  --tw-scale-y: .95;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+.active\:bg-zinc-200:active {
+  --tw-bg-opacity: 1;
+  background-color: rgb(228 228 231 / var(--tw-bg-opacity, 1));
+}
+
+.active\:opacity-80:active {
+  opacity: 0.8;
+}
+
+.dark\:border-zinc-300:is(.dark *) {
+  --tw-border-opacity: 1;
+  border-color: rgb(212 212 216 / var(--tw-border-opacity, 1));
+}
+
+.dark\:border-zinc-400:is(.dark *) {
+  --tw-border-opacity: 1;
+  border-color: rgb(161 161 170 / var(--tw-border-opacity, 1));
+}
+
+.dark\:border-zinc-500:is(.dark *) {
+  --tw-border-opacity: 1;
+  border-color: rgb(113 113 122 / var(--tw-border-opacity, 1));
+}
+
+.dark\:border-zinc-600:is(.dark *) {
+  --tw-border-opacity: 1;
+  border-color: rgb(82 82 91 / var(--tw-border-opacity, 1));
+}
+
+.dark\:border-zinc-700:is(.dark *) {
+  --tw-border-opacity: 1;
+  border-color: rgb(63 63 70 / var(--tw-border-opacity, 1));
+}
+
+.dark\:border-zinc-800:is(.dark *) {
+  --tw-border-opacity: 1;
+  border-color: rgb(39 39 42 / var(--tw-border-opacity, 1));
+}
+
+.dark\:bg-zinc-100:is(.dark *) {
+  --tw-bg-opacity: 1;
+  background-color: rgb(244 244 245 / var(--tw-bg-opacity, 1));
+}
+
+.dark\:bg-zinc-200:is(.dark *) {
+  --tw-bg-opacity: 1;
+  background-color: rgb(228 228 231 / var(--tw-bg-opacity, 1));
+}
+
+.dark\:bg-zinc-800:is(.dark *) {
+  --tw-bg-opacity: 1;
+  background-color: rgb(39 39 42 / var(--tw-bg-opacity, 1));
+}
+
+.dark\:bg-zinc-900:is(.dark *) {
+  --tw-bg-opacity: 1;
+  background-color: rgb(24 24 27 / var(--tw-bg-opacity, 1));
+}
+
+.dark\:bg-zinc-950:is(.dark *) {
+  --tw-bg-opacity: 1;
+  background-color: rgb(9 9 11 / var(--tw-bg-opacity, 1));
+}
+
+.dark\:text-black:is(.dark *) {
+  --tw-text-opacity: 1;
+  color: rgb(0 0 0 / var(--tw-text-opacity, 1));
+}
+
+.dark\:text-white:is(.dark *) {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}
+
+.dark\:text-zinc-100:is(.dark *) {
+  --tw-text-opacity: 1;
+  color: rgb(244 244 245 / var(--tw-text-opacity, 1));
+}
+
+.dark\:text-zinc-200:is(.dark *) {
+  --tw-text-opacity: 1;
+  color: rgb(228 228 231 / var(--tw-text-opacity, 1));
+}
+
+.dark\:text-zinc-300:is(.dark *) {
+  --tw-text-opacity: 1;
+  color: rgb(212 212 216 / var(--tw-text-opacity, 1));
+}
+
+.dark\:text-zinc-400:is(.dark *) {
+  --tw-text-opacity: 1;
+  color: rgb(161 161 170 / var(--tw-text-opacity, 1));
+}
+
+.dark\:text-zinc-500:is(.dark *) {
+  --tw-text-opacity: 1;
+  color: rgb(113 113 122 / var(--tw-text-opacity, 1));
+}
+
+.dark\:selection\:bg-white *:is(.dark *)::-moz-selection {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
+}
+
+.dark\:selection\:bg-white *:is(.dark *)::selection {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
+}
+
+.dark\:selection\:text-black *:is(.dark *)::-moz-selection {
+  --tw-text-opacity: 1;
+  color: rgb(0 0 0 / var(--tw-text-opacity, 1));
+}
+
+.dark\:selection\:text-black *:is(.dark *)::selection {
+  --tw-text-opacity: 1;
+  color: rgb(0 0 0 / var(--tw-text-opacity, 1));
+}
+
+.dark\:selection\:bg-white:is(.dark *)::-moz-selection {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
+}
+
+.dark\:selection\:bg-white:is(.dark *)::selection {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
+}
+
+.dark\:selection\:text-black:is(.dark *)::-moz-selection {
+  --tw-text-opacity: 1;
+  color: rgb(0 0 0 / var(--tw-text-opacity, 1));
+}
+
+.dark\:selection\:text-black:is(.dark *)::selection {
+  --tw-text-opacity: 1;
+  color: rgb(0 0 0 / var(--tw-text-opacity, 1));
+}
+
+.dark\:hover\:text-white:hover:is(.dark *) {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}
+
+.dark\:active\:bg-zinc-800:active:is(.dark *) {
+  --tw-bg-opacity: 1;
+  background-color: rgb(39 39 42 / var(--tw-bg-opacity, 1));
+}
+
+@media (min-width: 640px) {
+  .sm\:min-h-\[320px\] {
+    min-height: 320px;
+  }
+
+  .sm\:text-2xl {
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+
+  .sm\:text-3xl {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+  }
+
+  .sm\:text-\[11px\] {
+    font-size: 11px;
+  }
+
+  .sm\:text-base {
+    font-size: 1rem;
+    line-height: 1.5rem;
+  }
+
+  .sm\:text-lg {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+  }
+
+  .sm\:text-sm {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+  }
+
+  .sm\:text-xl {
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+  }
+}
+
+  </style>
+  <style>
+    /* E-Ink 및 고대비 환경을 위한 기본 스타일 */
+    body {
+      font-family: 'Inter', 'Noto Sans KR', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* 수식 타이포그래피 */
+    .math-expr {
+      font-family: 'Latin Modern Math', 'STIX Two Math', 'Cambria Math', 'Times New Roman', 'Noto Serif KR', serif;
+      font-weight: 400 !important;
+      letter-spacing: 0.01em;
+    }
+    .math-expr sup {
+      font-size: 0.68em;
+      font-weight: 400;
+      vertical-align: super;
+      line-height: 0;
+    }
+
+    /* E-Ink 환경에서 깜빡임을 최소화하기 위해 애니메이션 제거 옵션 대신 간결한 전환 */
+    .card-flip {
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    /* 스크롤바 숨기기 (모바일/Palma 최적화) */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-white text-black dark:bg-zinc-950 dark:text-zinc-100 min-h-screen transition-colors duration-200 selection:bg-black selection:text-white dark:selection:bg-white dark:selection:text-black">
+
+  <!-- 전체 컨테이너 (모바일 및 Palma 세로 비율에 최적화) -->
+  <div class="max-w-3xl mx-auto px-4 py-5 pb-16">
+
+    <!-- 상단 헤더 & 테마 토글 -->
+    <header class="flex items-center justify-between gap-3 pb-4 border-b-2 border-black dark:border-zinc-700">
+      <div>
+        <h1 class="text-xl sm:text-2xl font-black tracking-tight">곱셈·인수분해 암기장</h1>
+        <p class="text-xs sm:text-sm font-medium text-zinc-600 dark:text-zinc-400 mt-0.5">
+          암기 진행률: <span id="progress-text" class="font-bold text-black dark:text-white">0 / 19</span>
+        </p>
+      </div>
+      
+      <!-- 라이트(E-Ink) / 다크 모드 토글 버튼 -->
+      <button id="theme-toggle" type="button" 
+        class="px-3.5 py-2 rounded-lg border-2 border-black dark:border-zinc-400 bg-white dark:bg-zinc-900 text-black dark:text-white text-xs sm:text-sm font-bold active:scale-95 transition-transform flex items-center gap-1.5 shrink-0">
+        <span id="theme-icon">🌙</span>
+        <span id="theme-label">다크 모드</span>
+      </button>
+    </header>
+
+    <!-- 진행률 바 (고대비) -->
+    <div class="w-full h-2.5 bg-zinc-200 dark:bg-zinc-800 rounded-full overflow-hidden mt-3 border border-black dark:border-zinc-600">
+      <div id="progress-bar" class="h-full bg-black dark:bg-zinc-200 transition-all duration-300" style="width: 0%;"></div>
+    </div>
+
+    <!-- 모드 전환 탭 (목록 암기 / 플래시카드) -->
+    <div class="grid grid-cols-2 gap-2 mt-4">
+      <button id="tab-list" type="button"
+        class="py-3 rounded-xl border-2 border-black dark:border-zinc-300 font-bold text-sm sm:text-base bg-black text-white dark:bg-zinc-100 dark:text-black">
+        📋 목록 암기 모드
+      </button>
+      <button id="tab-card" type="button"
+        class="py-3 rounded-xl border-2 border-black dark:border-zinc-600 font-bold text-sm sm:text-base bg-white text-black dark:bg-zinc-900 dark:text-zinc-300">
+        🗂️ 플래시카드 퀴즈
+      </button>
+    </div>
+
+    <!-- 필터링 바 -->
+    <div class="flex items-center gap-2 mt-4 overflow-x-auto no-scrollbar pb-1">
+      <button data-filter="all" class="filter-btn shrink-0 px-3.5 py-2 rounded-lg border-2 border-black dark:border-zinc-300 text-xs sm:text-sm font-bold bg-black text-white dark:bg-zinc-200 dark:text-black">
+        전체 (19)
+      </button>
+      <button data-filter="corrected" class="filter-btn shrink-0 px-3.5 py-2 rounded-lg border-2 border-black dark:border-zinc-600 text-xs sm:text-sm font-bold bg-white text-black dark:bg-zinc-900 dark:text-zinc-300">
+        오타 수정·보완
+      </button>
+      <button data-filter="unmemorized" class="filter-btn shrink-0 px-3.5 py-2 rounded-lg border-2 border-black dark:border-zinc-600 text-xs sm:text-sm font-bold bg-white text-black dark:bg-zinc-900 dark:text-zinc-300">
+        미암기 공식만
+      </button>
+    </div>
+
+    <!-- 1. 목록 암기 모드 섹션 -->
+    <section id="list-view" class="mt-4">
+      <!-- 일괄 제어 버튼 -->
+      <div class="flex items-center justify-between gap-2 mb-3">
+        <span id="list-count" class="text-xs sm:text-sm font-bold text-zinc-700 dark:text-zinc-300">표시 중: 19개</span>
+        <div class="flex gap-2">
+          <button id="btn-hide-all" type="button"
+            class="px-3 py-1.5 rounded-lg border-2 border-black dark:border-zinc-500 bg-white dark:bg-zinc-900 text-xs font-bold active:bg-zinc-200 dark:active:bg-zinc-800">
+            모두 가리기
+          </button>
+          <button id="btn-show-all" type="button"
+            class="px-3 py-1.5 rounded-lg border-2 border-black dark:border-zinc-500 bg-white dark:bg-zinc-900 text-xs font-bold active:bg-zinc-200 dark:active:bg-zinc-800">
+            모두 보기
+          </button>
+        </div>
+      </div>
+
+      <!-- 카드 리스트 컨테이너 -->
+      <div id="list-container" class="space-y-3">
+        <!-- JS로 동적 렌더링 -->
+      </div>
+    </section>
+
+    <!-- 2. 플래시카드 퀴즈 모드 섹션 -->
+    <section id="card-view" class="mt-4 hidden">
+      <!-- 상단 카드 컨트롤: 진행률 & 셔플 -->
+      <div class="flex items-center justify-between mb-3">
+        <div class="text-sm sm:text-base font-black">
+          카드 <span id="card-index">1</span> / <span id="card-total">19</span>
+        </div>
+        <button id="btn-shuffle" type="button"
+          class="px-3 py-1.5 rounded-lg border-2 border-black dark:border-zinc-500 bg-white dark:bg-zinc-900 text-xs sm:text-sm font-bold active:bg-zinc-200 dark:active:bg-zinc-800">
+          🔀 순서 섞기 (셔플)
+        </button>
+      </div>
+
+      <!-- 메인 플래시카드 -->
+      <div id="flashcard" role="button" tabindex="0"
+        class="card-flip min-h-[290px] sm:min-h-[320px] w-full rounded-2xl border-2 border-black dark:border-zinc-300 bg-white dark:bg-zinc-900 p-6 flex flex-col justify-between cursor-pointer select-none shadow-sm">
+        
+        <!-- 카드 헤더 (번호, 별칭, 오타수정 뱃지, 암기 체크) -->
+        <div class="flex items-start justify-between gap-2">
+          <div class="flex flex-wrap items-center gap-2">
+            <span id="fc-id" class="px-2.5 py-0.5 rounded bg-black text-white dark:bg-zinc-100 dark:text-black text-xs font-black">1</span>
+            <span id="fc-name" class="text-lg sm:text-xl font-black">태양</span>
+            <span id="fc-badge" class="hidden px-2 py-0.5 rounded border border-black dark:border-zinc-400 text-[11px] font-bold">수정/보완</span>
+          </div>
+          <button id="fc-check-btn" type="button"
+            class="px-3 py-1.5 rounded-lg border-2 border-black dark:border-zinc-400 text-xs font-bold shrink-0">
+            ☐ 외웠음
+          </button>
+        </div>
+
+        <!-- 카드 중앙: 문제(앞면) / 정답(뒷면) -->
+        <div class="my-6 text-center">
+          <div class="text-xs font-bold uppercase tracking-wider text-zinc-500 dark:text-zinc-400 mb-2">
+            <span id="fc-side-label">좌변 (문제)</span>
+          </div>
+          <div id="fc-lhs" class="math-expr text-2xl sm:text-3xl font-bold leading-snug break-words">
+            <!-- 좌변 수식 -->
+          </div>
+
+          <!-- 정답 영역 (뒤집었을 때 표시) -->
+          <div id="fc-answer-area" class="hidden mt-5 pt-5 border-t-2 border-dashed border-black dark:border-zinc-600">
+            <div class="text-xs font-bold uppercase tracking-wider text-zinc-500 dark:text-zinc-400 mb-2">우변 (정답)</div>
+            <div id="fc-rhs" class="math-expr text-xl sm:text-2xl font-bold leading-relaxed break-words">
+              <!-- 우변 수식 -->
+            </div>
+            <div id="fc-note" class="mt-4 text-xs sm:text-sm font-medium bg-zinc-100 dark:bg-zinc-800 border border-black dark:border-zinc-600 rounded-lg p-3 text-left">
+              <!-- 메모 / 오타 수정 포인트 -->
+            </div>
+          </div>
+        </div>
+
+        <!-- 카드 하단 안내 -->
+        <div class="text-center text-xs font-bold text-zinc-500 dark:text-zinc-400">
+          <span id="fc-hint">카드를 터치하면 정답과 메모가 표시됩니다</span>
+        </div>
+      </div>
+
+      <!-- 이전 / 다음 네비게이션 -->
+      <div class="grid grid-cols-2 gap-3 mt-4">
+        <button id="btn-prev" type="button"
+          class="py-3.5 rounded-xl border-2 border-black dark:border-zinc-400 bg-white dark:bg-zinc-900 font-black text-base active:bg-zinc-200 dark:active:bg-zinc-800">
+          ← 이전
+        </button>
+        <button id="btn-next" type="button"
+          class="py-3.5 rounded-xl border-2 border-black dark:border-zinc-300 bg-black text-white dark:bg-zinc-100 dark:text-black font-black text-base active:opacity-80">
+          다음 →
+        </button>
+      </div>
+    </section>
+
+    <!-- 빈 결과 안내 메시지 -->
+    <div id="empty-state" class="hidden mt-8 p-8 text-center rounded-2xl border-2 border-dashed border-black dark:border-zinc-600">
+      <p class="text-base font-bold">해당 조건의 공식이 없습니다.</p>
+      <p class="text-xs sm:text-sm text-zinc-600 dark:text-zinc-400 mt-1">다른 필터를 선택하거나 모두 외우셨습니다!</p>
+    </div>
+
+    <!-- 하단 암기 기록 초기화 버튼 -->
+    <footer class="mt-10 pt-4 border-t border-zinc-300 dark:border-zinc-800 flex items-center justify-between text-xs text-zinc-500 dark:text-zinc-400">
+      <span>모든 진행 상태는 기기에 자동 저장됩니다.</span>
+      <button id="btn-reset" type="button" class="underline font-bold hover:text-black dark:hover:text-white">
+        암기 체크 초기화
+      </button>
+    </footer>
+
+  </div>
+
+  <!-- 초기화 확인 모달 (alert/confirm 대체) -->
+  <div id="reset-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4">
+    <div class="w-full max-w-sm rounded-2xl border-2 border-black dark:border-zinc-400 bg-white dark:bg-zinc-900 p-5 text-center">
+      <h2 class="text-lg font-black mb-2">암기 기록 초기화</h2>
+      <p class="text-sm text-zinc-700 dark:text-zinc-300 mb-5">체크한 모든 '외웠음' 기록을 초기화할까요?</p>
+      <div class="grid grid-cols-2 gap-2">
+        <button id="modal-cancel" type="button" class="py-2.5 rounded-lg border-2 border-black dark:border-zinc-500 font-bold text-sm">취소</button>
+        <button id="modal-confirm" type="button" class="py-2.5 rounded-lg border-2 border-black dark:border-zinc-300 bg-black text-white dark:bg-zinc-100 dark:text-black font-bold text-sm">초기화</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // 1. 수식 데이터 (사진 속 고유 별칭, 오타 수정 및 보완 완료)
+    const FORMULAS = [
+      {
+        id: 1,
+        name: "태양",
+        lhs: "(a + b)<sup>2</sup>",
+        rhs: "a<sup>2</sup> + 2ab + b<sup>2</sup><br>= (a - b)<sup>2</sup> + 4ab",
+        note: "메모: 해인사 빛이서",
+        corrected: false
+      },
+      {
+        id: 2,
+        name: "빛",
+        lhs: "(a - b)<sup>2</sup>",
+        rhs: "a<sup>2</sup> - 2ab + b<sup>2</sup><br>= (a + b)<sup>2</sup> - 4ab",
+        note: "오타 수정: -b² → +b², +2ab → -2ab",
+        corrected: true
+      },
+      {
+        id: 3,
+        name: "종이별",
+        lhs: "a<sup>2</sup> + b<sup>2</sup>",
+        rhs: "(a + b)<sup>2</sup> - 2ab<br>= (a - b)<sup>2</sup> + 2ab",
+        note: "메모: 종 2개",
+        corrected: false
+      },
+      {
+        id: 4,
+        name: "그림자",
+        lhs: "a<sup>2</sup> - b<sup>2</sup>",
+        rhs: "(a + b)(a - b)",
+        note: "합차 공식",
+        corrected: false
+      },
+      {
+        id: 5,
+        name: "달",
+        lhs: "(a + b)<sup>3</sup>",
+        rhs: "a<sup>3</sup> + 3a<sup>2</sup>b + 3ab<sup>2</sup> + b<sup>3</sup><br>= a<sup>3</sup> + b<sup>3</sup> + 3ab(a + b)",
+        note: "",
+        corrected: false
+      },
+      {
+        id: 6,
+        name: "달무리",
+        lhs: "(a - b)<sup>3</sup>",
+        rhs: "a<sup>3</sup> - 3a<sup>2</sup>b + 3ab<sup>2</sup> - b<sup>3</sup><br>= a<sup>3</sup> - b<sup>3</sup> - 3ab(a - b)",
+        note: "",
+        corrected: false
+      },
+      {
+        id: 7,
+        name: "별",
+        lhs: "a<sup>3</sup> + b<sup>3</sup>",
+        rhs: "(a + b)<sup>3</sup> - 3ab(a + b)<br>= (a + b)(a<sup>2</sup> - ab + b<sup>2</sup>)",
+        note: "오타 수정: -b² → +b², +ab → -ab",
+        corrected: true
+      },
+      {
+        id: 8,
+        name: "별똥",
+        lhs: "a<sup>3</sup> - b<sup>3</sup>",
+        rhs: "(a - b)<sup>3</sup> + 3ab(a - b)<br>= (a - b)(a<sup>2</sup> + ab + b<sup>2</sup>)",
+        note: "오타 수정: +b²로 정리, +ab 위치 정렬",
+        corrected: true
+      },
+      {
+        id: 9,
+        name: "카메라",
+        lhs: "(x + a)(x + b)",
+        rhs: "x<sup>2</sup> + (a + b)x + ab",
+        note: "",
+        corrected: false
+      },
+      {
+        id: 10,
+        name: "망원경",
+        lhs: "(x + a)(x + b)(x + c)",
+        rhs: "x<sup>3</sup> + (a + b + c)x<sup>2</sup><br>+ (ab + bc + ca)x + abc",
+        note: "오타 수정: x² → x³, 괄호 보완",
+        corrected: true
+      },
+      {
+        id: 11,
+        name: "4기통",
+        lhs: "a<sup>4</sup> + a<sup>2</sup>b<sup>2</sup> + b<sup>4</sup>",
+        rhs: "(a<sup>2</sup> + ab + b<sup>2</sup>)(a<sup>2</sup> - ab + b<sup>2</sup>)",
+        note: "",
+        corrected: false
+      },
+      {
+        id: 12,
+        name: "4기통 (추가)",
+        lhs: "a<sup>4</sup> - b<sup>4</sup>",
+        rhs: "(a + b)(a - b)(a<sup>2</sup> + b<sup>2</sup>)",
+        note: "합차 공식 연속 적용 (추가됨)",
+        corrected: true
+      },
+      {
+        id: 13,
+        name: "쌍둥이 (일반형)",
+        lhs: "(ax + b)(cx + d)",
+        rhs: "acx<sup>2</sup> + (ad + bc)x + bd",
+        note: "이름 보완 및 괄호 보완",
+        corrected: true
+      },
+      {
+        id: 14,
+        name: "화성",
+        lhs: "(a + b + c)<sup>2</sup>",
+        rhs: "a<sup>2</sup> + b<sup>2</sup> + c<sup>2</sup> + 2(ab + bc + ca)",
+        note: "",
+        corrected: false
+      },
+      {
+        id: 15,
+        name: "이별",
+        lhs: "a<sup>2</sup> + b<sup>2</sup> + c<sup>2</sup>",
+        rhs: "(a + b + c)<sup>2</sup> - 2(ab + bc + ca)",
+        note: "",
+        corrected: false
+      },
+      {
+        id: 16,
+        name: "샛별",
+        lhs: "a<sup>3</sup> + b<sup>3</sup> + c<sup>3</sup>",
+        rhs: "(a + b + c)(a<sup>2</sup> + b<sup>2</sup> + c<sup>2</sup> - ab - bc - ca)<br>+ 3abc",
+        note: "",
+        corrected: false
+      },
+      {
+        id: 17,
+        name: "콧물",
+        lhs: "a<sup>3</sup> + b<sup>3</sup> + c<sup>3</sup> - 3abc",
+        rhs: "(a + b + c)(a<sup>2</sup> + b<sup>2</sup> + c<sup>2</sup> - ab - bc - ca)",
+        note: "",
+        corrected: false
+      },
+      {
+        id: 18,
+        name: "눈물",
+        lhs: "a<sup>2</sup> + b<sup>2</sup> + c<sup>2</sup> - ab - bc - ca",
+        rhs: "½ { (a - b)<sup>2</sup> + (b - c)<sup>2</sup> + (c - a)<sup>2</sup> }",
+        note: "",
+        corrected: false
+      },
+      {
+        id: 19,
+        name: "손수건",
+        lhs: "a<sup>2</sup> + b<sup>2</sup> + c<sup>2</sup> + ab + bc + ca",
+        rhs: "½ { (a + b)<sup>2</sup> + (b + c)<sup>2</sup> + (c + a)<sup>2</sup> }",
+        note: "",
+        corrected: false
+      }
+    ];
+
+    // 2. 앱 상태 (localStorage 연동)
+    const STORAGE_KEYS = {
+      THEME: 'fm_theme_v1',
+      MEMORIZED: 'fm_memorized_v1'
+    };
+
+    let state = {
+      theme: localStorage.getItem(STORAGE_KEYS.THEME) || 'light', // 기본값: E-Ink 라이트 모드
+      viewMode: 'list', // 'list' | 'card'
+      filter: 'all', // 'all' | 'corrected' | 'unmemorized'
+      memorizedIds: loadMemorizedIds(),
+      revealedMap: {}, // 목록 모드에서 개별 우변 표시 여부 { id: boolean }
+      cardOrder: FORMULAS.map(f => f.id), // 셔플 지원용 순서 배열
+      currentCardIdx: 0,
+      isCardFlipped: false
+    };
+
+    function loadMemorizedIds() {
+      try {
+        const saved = localStorage.getItem(STORAGE_KEYS.MEMORIZED);
+        return saved ? JSON.parse(saved) : [];
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function saveMemorizedIds() {
+      try {
+        localStorage.setItem(STORAGE_KEYS.MEMORIZED, JSON.stringify(state.memorizedIds));
+      } catch (e) {
+        // 저장 실패 시 무시
+      }
+    }
+
+    // 3. 테마 적용
+    function applyTheme() {
+      const html = document.documentElement;
+      const icon = document.getElementById('theme-icon');
+      const label = document.getElementById('theme-label');
+
+      if (state.theme === 'dark') {
+        html.classList.add('dark');
+        icon.textContent = '☀️';
+        label.textContent = '라이트(E-Ink)';
+      } else {
+        html.classList.remove('dark');
+        icon.textContent = '🌙';
+        label.textContent = '다크 모드';
+      }
+      try {
+        localStorage.setItem(STORAGE_KEYS.THEME, state.theme);
+      } catch (e) {}
+    }
+
+    // 4. 필터링된 공식 목록 가져오기
+    function getFilteredFormulas(useCardOrder = false) {
+      let baseList = useCardOrder
+        ? state.cardOrder.map(id => FORMULAS.find(f => f.id === id))
+        : [...FORMULAS];
+
+      if (state.filter === 'corrected') {
+        return baseList.filter(f => f.corrected);
+      }
+      if (state.filter === 'unmemorized') {
+        return baseList.filter(f => !state.memorizedIds.includes(f.id));
+      }
+      return baseList;
+    }
+
+    // 5. 진행률 업데이트
+    function updateProgress() {
+      const total = FORMULAS.length;
+      const done = state.memorizedIds.length;
+      const pct = Math.round((done / total) * 100);
+
+      document.getElementById('progress-text').textContent = `${done} / ${total}`;
+      document.getElementById('progress-bar').style.width = `${pct}%`;
+    }
+
+    // 6. 외웠음 토글
+    function toggleMemorized(id) {
+      const idx = state.memorizedIds.indexOf(id);
+      if (idx > -1) {
+        state.memorizedIds.splice(idx, 1);
+      } else {
+        state.memorizedIds.push(id);
+      }
+      saveMemorizedIds();
+      updateProgress();
+      render();
+    }
+
+    // 7. 목록 암기 모드 렌더링
+    function renderListView() {
+      const container = document.getElementById('list-container');
+      const items = getFilteredFormulas(false);
+      document.getElementById('list-count').textContent = `표시 중: ${items.length}개`;
+
+      if (items.length === 0) {
+        container.innerHTML = '';
+        document.getElementById('empty-state').classList.remove('hidden');
+        return;
+      }
+      document.getElementById('empty-state').classList.add('hidden');
+
+      container.innerHTML = items.map(item => {
+        const isMemorized = state.memorizedIds.includes(item.id);
+        const isRevealed = !!state.revealedMap[item.id];
+
+        return `
+          <div class="rounded-xl border-2 border-black dark:border-zinc-600 bg-white dark:bg-zinc-900 overflow-hidden ${isMemorized ? 'opacity-75' : ''}">
+            <!-- 상단: 번호, 별칭, 오타수정 뱃지, 외웠음 체크 -->
+            <div class="flex items-center justify-between gap-2 px-4 py-2.5 bg-zinc-100 dark:bg-zinc-800 border-b border-black dark:border-zinc-600">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="px-2 py-0.5 rounded bg-black text-white dark:bg-zinc-200 dark:text-black text-xs font-black">${item.id}</span>
+                <span class="font-black text-sm sm:text-base">${item.name}</span>
+                ${item.corrected ? `<span class="px-1.5 py-0.5 rounded border border-black dark:border-zinc-400 text-[10px] sm:text-[11px] font-bold">수정·보완</span>` : ''}
+              </div>
+              <button type="button" onclick="toggleMemorized(${item.id})"
+                class="px-2.5 py-1 rounded-md border border-black dark:border-zinc-400 text-xs font-bold shrink-0 ${isMemorized ? 'bg-black text-white dark:bg-zinc-200 dark:text-black' : 'bg-white text-black dark:bg-zinc-900 dark:text-zinc-200'}">
+                ${isMemorized ? '☑ 외웠음' : '☐ 체크'}
+              </button>
+            </div>
+
+            <!-- 본문: 좌변 & 우변 (터치해서 가리기/보기) -->
+            <div class="p-4 flex flex-col gap-3">
+              <div class="math-expr text-lg sm:text-xl font-bold leading-snug">
+                ${item.lhs} <span class="text-zinc-400 dark:text-zinc-500 mx-1">=</span>
+              </div>
+
+              <button type="button" onclick="toggleReveal(${item.id})"
+                class="w-full text-left rounded-lg border-2 ${isRevealed ? 'border-black dark:border-zinc-400 bg-white dark:bg-zinc-950' : 'border-dashed border-black dark:border-zinc-500 bg-zinc-100 dark:bg-zinc-800'} p-3.5 transition-colors">
+                ${isRevealed ? `
+                  <div class="math-expr text-base sm:text-lg font-bold leading-relaxed">
+                    ${item.rhs}
+                  </div>
+                  ${item.note ? `<div class="mt-2.5 pt-2 border-t border-zinc-300 dark:border-zinc-700 text-xs font-semibold text-zinc-700 dark:text-zinc-300">💡 ${item.note}</div>` : ''}
+                ` : `
+                  <div class="text-center text-xs sm:text-sm font-bold text-zinc-600 dark:text-zinc-300 py-1">
+                    터치하여 정답 보기
+                  </div>
+                `}
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function toggleReveal(id) {
+      state.revealedMap[id] = !state.revealedMap[id];
+      renderListView();
+    }
+
+    // 8. 플래시카드 퀴즈 모드 렌더링
+    function renderCardView() {
+      const items = getFilteredFormulas(true);
+      const cardEl = document.getElementById('flashcard');
+      const emptyEl = document.getElementById('empty-state');
+
+      if (items.length === 0) {
+        cardEl.classList.add('hidden');
+        document.getElementById('card-index').textContent = '0';
+        document.getElementById('card-total').textContent = '0';
+        emptyEl.classList.remove('hidden');
+        return;
+      }
+
+      emptyEl.classList.add('hidden');
+      cardEl.classList.remove('hidden');
+
+      if (state.currentCardIdx >= items.length) state.currentCardIdx = 0;
+      if (state.currentCardIdx < 0) state.currentCardIdx = items.length - 1;
+
+      const item = items[state.currentCardIdx];
+      const isMemorized = state.memorizedIds.includes(item.id);
+
+      document.getElementById('card-index').textContent = state.currentCardIdx + 1;
+      document.getElementById('card-total').textContent = items.length;
+      document.getElementById('fc-id').textContent = item.id;
+      document.getElementById('fc-name').textContent = item.name;
+
+      const badge = document.getElementById('fc-badge');
+      if (item.corrected) {
+        badge.classList.remove('hidden');
+      } else {
+        badge.classList.add('hidden');
+      }
+
+      const checkBtn = document.getElementById('fc-check-btn');
+      checkBtn.textContent = isMemorized ? '☑ 외웠음' : '☐ 외웠음';
+      checkBtn.className = `px-3 py-1.5 rounded-lg border-2 border-black dark:border-zinc-400 text-xs font-bold shrink-0 ${
+        isMemorized
+          ? 'bg-black text-white dark:bg-zinc-100 dark:text-black'
+          : 'bg-white text-black dark:bg-zinc-900 dark:text-zinc-200'
+      }`;
+      checkBtn.onclick = (e) => {
+        e.stopPropagation();
+        toggleMemorized(item.id);
+      };
+
+      document.getElementById('fc-lhs').innerHTML = item.lhs;
+      document.getElementById('fc-rhs').innerHTML = item.rhs;
+
+      const noteEl = document.getElementById('fc-note');
+      if (item.note) {
+        noteEl.textContent = `💡 ${item.note}`;
+        noteEl.classList.remove('hidden');
+      } else {
+        noteEl.classList.add('hidden');
+      }
+
+      const answerArea = document.getElementById('fc-answer-area');
+      const hint = document.getElementById('fc-hint');
+      if (state.isCardFlipped) {
+        answerArea.classList.remove('hidden');
+        hint.textContent = '다시 터치하면 정답이 숨겨집니다';
+      } else {
+        answerArea.classList.add('hidden');
+        hint.textContent = '카드를 터치하면 정답과 메모가 표시됩니다';
+      }
+    }
+
+    // 9. 통합 렌더링
+    function render() {
+      const listView = document.getElementById('list-view');
+      const cardView = document.getElementById('card-view');
+      const tabList = document.getElementById('tab-list');
+      const tabCard = document.getElementById('tab-card');
+
+      // 탭 스타일
+      if (state.viewMode === 'list') {
+        listView.classList.remove('hidden');
+        cardView.classList.add('hidden');
+        tabList.className = 'py-3 rounded-xl border-2 border-black dark:border-zinc-300 font-bold text-sm sm:text-base bg-black text-white dark:bg-zinc-100 dark:text-black';
+        tabCard.className = 'py-3 rounded-xl border-2 border-black dark:border-zinc-600 font-bold text-sm sm:text-base bg-white text-black dark:bg-zinc-900 dark:text-zinc-300';
+        renderListView();
+      } else {
+        listView.classList.add('hidden');
+        cardView.classList.remove('hidden');
+        tabCard.className = 'py-3 rounded-xl border-2 border-black dark:border-zinc-300 font-bold text-sm sm:text-base bg-black text-white dark:bg-zinc-100 dark:text-black';
+        tabList.className = 'py-3 rounded-xl border-2 border-black dark:border-zinc-600 font-bold text-sm sm:text-base bg-white text-black dark:bg-zinc-900 dark:text-zinc-300';
+        renderCardView();
+      }
+
+      // 필터 버튼 스타일
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        const isActive = btn.dataset.filter === state.filter;
+        btn.className = isActive
+          ? 'filter-btn shrink-0 px-3.5 py-2 rounded-lg border-2 border-black dark:border-zinc-300 text-xs sm:text-sm font-bold bg-black text-white dark:bg-zinc-200 dark:text-black'
+          : 'filter-btn shrink-0 px-3.5 py-2 rounded-lg border-2 border-black dark:border-zinc-600 text-xs sm:text-sm font-bold bg-white text-black dark:bg-zinc-900 dark:text-zinc-300';
+      });
+    }
+
+    // 10. 이벤트 리스너 등록
+    document.getElementById('theme-toggle').addEventListener('click', () => {
+      state.theme = state.theme === 'light' ? 'dark' : 'light';
+      applyTheme();
+    });
+
+    document.getElementById('tab-list').addEventListener('click', () => {
+      state.viewMode = 'list';
+      render();
+    });
+
+    document.getElementById('tab-card').addEventListener('click', () => {
+      state.viewMode = 'card';
+      state.isCardFlipped = false;
+      render();
+    });
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        state.filter = btn.dataset.filter;
+        state.currentCardIdx = 0;
+        state.isCardFlipped = false;
+        render();
+      });
+    });
+
+    // 모두 가리기 / 모두 보기
+    document.getElementById('btn-hide-all').addEventListener('click', () => {
+      state.revealedMap = {};
+      renderListView();
+    });
+
+    document.getElementById('btn-show-all').addEventListener('click', () => {
+      FORMULAS.forEach(f => { state.revealedMap[f.id] = true; });
+      renderListView();
+    });
+
+    // 플래시카드 뒤집기
+    document.getElementById('flashcard').addEventListener('click', () => {
+      state.isCardFlipped = !state.isCardFlipped;
+      renderCardView();
+    });
+
+    // 이전 / 다음 / 셔플
+    document.getElementById('btn-prev').addEventListener('click', () => {
+      state.currentCardIdx -= 1;
+      state.isCardFlipped = false;
+      renderCardView();
+    });
+
+    document.getElementById('btn-next').addEventListener('click', () => {
+      state.currentCardIdx += 1;
+      state.isCardFlipped = false;
+      renderCardView();
+    });
+
+    document.getElementById('btn-shuffle').addEventListener('click', () => {
+      for (let i = state.cardOrder.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [state.cardOrder[i], state.cardOrder[j]] = [state.cardOrder[j], state.cardOrder[i]];
+      }
+      state.currentCardIdx = 0;
+      state.isCardFlipped = false;
+      renderCardView();
+    });
+
+    // 초기화 모달
+    const resetModal = document.getElementById('reset-modal');
+    document.getElementById('btn-reset').addEventListener('click', () => {
+      resetModal.classList.remove('hidden');
+    });
+    document.getElementById('modal-cancel').addEventListener('click', () => {
+      resetModal.classList.add('hidden');
+    });
+    document.getElementById('modal-confirm').addEventListener('click', () => {
+      state.memorizedIds = [];
+      saveMemorizedIds();
+      updateProgress();
+      resetModal.classList.add('hidden');
+      render();
+    });
+
+    // 초기화 실행
+    applyTheme();
+    updateProgress();
+    render();
+  </script>
+</body>
+</html>
