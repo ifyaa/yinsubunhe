@@ -854,6 +854,10 @@ video {
   background-color: rgb(0 0 0 / 0.6);
 }
 
+.bg-transparent {
+  background-color: transparent;
+}
+
 .bg-white {
   --tw-bg-opacity: 1;
   background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
@@ -1241,9 +1245,13 @@ video {
   border-color: rgb(39 39 42 / var(--tw-border-opacity, 1));
 }
 
-.dark\:bg-zinc-100:is(.dark *) {
+.dark\:bg-black:is(.dark *) {
   --tw-bg-opacity: 1;
-  background-color: rgb(244 244 245 / var(--tw-bg-opacity, 1));
+  background-color: rgb(0 0 0 / var(--tw-bg-opacity, 1));
+}
+
+.dark\:bg-transparent:is(.dark *) {
+  background-color: transparent;
 }
 
 .dark\:bg-zinc-200:is(.dark *) {
@@ -1264,11 +1272,6 @@ video {
 .dark\:bg-zinc-950:is(.dark *) {
   --tw-bg-opacity: 1;
   background-color: rgb(9 9 11 / var(--tw-bg-opacity, 1));
-}
-
-.dark\:text-black:is(.dark *) {
-  --tw-text-opacity: 1;
-  color: rgb(0 0 0 / var(--tw-text-opacity, 1));
 }
 
 .dark\:text-white:is(.dark *) {
@@ -1441,12 +1444,6 @@ video {
         </p>
       </div>
       
-      <!-- 글자 크기 버튼 (80% ~ 150%, 누를 때마다 다음 크기) -->
-      <button id="size-toggle" type="button"
-        class="w-[5.5rem] px-3 py-2 rounded-lg border-2 border-black dark:border-zinc-400 bg-white dark:bg-zinc-900 text-black dark:text-white text-xs sm:text-sm font-bold active:scale-95 shrink-0 text-center">
-        글자 100%
-      </button>
-      
       <!-- 라이트(E-Ink) / 다크 모드 토글 버튼 -->
       <button id="theme-toggle" type="button" 
         class="px-3.5 py-2 rounded-lg border-2 border-black dark:border-zinc-400 bg-white dark:bg-zinc-900 text-black dark:text-white text-xs sm:text-sm font-bold active:scale-95 transition-transform flex items-center gap-1.5 shrink-0">
@@ -1463,7 +1460,7 @@ video {
     <!-- 모드 전환 탭 (목록 암기 / 플래시카드) -->
     <div class="grid grid-cols-2 gap-2 mt-4">
       <button id="tab-list" type="button"
-        class="py-3 rounded-xl border-2 border-black dark:border-zinc-300 font-bold text-sm sm:text-base bg-black text-white dark:bg-zinc-100 dark:text-black">
+        class="py-3 rounded-xl border-2 border-black dark:border-zinc-300 font-bold text-sm sm:text-base bg-black text-white dark:bg-black dark:text-white">
         📋 목록 암기 모드
       </button>
       <button id="tab-card" type="button"
@@ -1474,7 +1471,7 @@ video {
 
     <!-- 필터링 바 -->
     <div class="flex items-center gap-2 mt-4 overflow-x-auto no-scrollbar pb-1">
-      <button data-filter="all" class="filter-btn shrink-0 px-3.5 py-2 rounded-lg border-2 border-black dark:border-zinc-300 text-xs sm:text-sm font-bold bg-black text-white dark:bg-zinc-200 dark:text-black">
+      <button data-filter="all" class="filter-btn shrink-0 px-3.5 py-2 rounded-lg border-2 border-black dark:border-zinc-300 text-xs sm:text-sm font-bold bg-black text-white dark:bg-black dark:text-white">
         전체 (19)
       </button>
       <button data-filter="corrected" class="filter-btn shrink-0 px-3.5 py-2 rounded-lg border-2 border-black dark:border-zinc-600 text-xs sm:text-sm font-bold bg-white text-black dark:bg-zinc-900 dark:text-zinc-300">
@@ -1491,12 +1488,17 @@ video {
       <div class="flex items-center justify-between gap-2 mb-3">
         <span id="list-count" class="text-xs sm:text-sm font-bold text-zinc-700 dark:text-zinc-300">표시 중: 19개</span>
         <div class="flex gap-2">
+          <!-- 글자 크기 버튼 (목록 암기 컨트롤 줄로 이동) -->
+      <button id="size-toggle" type="button"
+        class="w-[5.5rem] px-3 py-2 rounded-lg border-2 border-black dark:border-zinc-400 bg-white dark:bg-zinc-900 text-black dark:text-white text-xs sm:text-sm font-bold active:scale-95 shrink-0 text-center">
+        글자 100%
+      </button>
           <button id="btn-hide-all" type="button"
-            class="px-3 py-1.5 rounded-lg border-2 border-black dark:border-zinc-500 bg-white dark:bg-zinc-900 text-xs font-bold active:bg-zinc-200 dark:active:bg-zinc-800">
+            class="px-3 py-1.5 rounded-lg border-2 border-black dark:border-zinc-500 bg-white dark:bg-zinc-900 text-xs font-bold active:bg-zinc-200 dark:active:bg-zinc-800 text-black dark:text-zinc-100">
             모두 가리기
           </button>
           <button id="btn-show-all" type="button"
-            class="px-3 py-1.5 rounded-lg border-2 border-black dark:border-zinc-500 bg-white dark:bg-zinc-900 text-xs font-bold active:bg-zinc-200 dark:active:bg-zinc-800">
+            class="px-3 py-1.5 rounded-lg border-2 border-black dark:border-zinc-500 bg-white dark:bg-zinc-900 text-xs font-bold active:bg-zinc-200 dark:active:bg-zinc-800 text-black dark:text-zinc-100">
             모두 보기
           </button>
         </div>
@@ -1516,7 +1518,7 @@ video {
           카드 <span id="card-index">1</span> / <span id="card-total">19</span>
         </div>
         <button id="btn-shuffle" type="button"
-          class="px-3 py-1.5 rounded-lg border-2 border-black dark:border-zinc-500 bg-white dark:bg-zinc-900 text-xs sm:text-sm font-bold active:bg-zinc-200 dark:active:bg-zinc-800">
+          class="px-3 py-1.5 rounded-lg border-2 border-black dark:border-zinc-500 bg-white dark:bg-zinc-900 text-xs sm:text-sm font-bold active:bg-zinc-200 dark:active:bg-zinc-800 text-black dark:text-zinc-100">
           🔀 순서 섞기 (셔플)
         </button>
       </div>
@@ -1528,12 +1530,12 @@ video {
         <!-- 카드 헤더 (번호, 별칭, 오타수정 뱃지, 암기 체크) -->
         <div class="flex items-start justify-between gap-2">
           <div class="flex flex-wrap items-center gap-2">
-            <span id="fc-id" class="px-2.5 py-0.5 rounded bg-black text-white dark:bg-zinc-100 dark:text-black text-xs font-black">1</span>
+            <span id="fc-id" class="px-2.5 py-0.5 rounded bg-black text-white dark:bg-black dark:text-white text-xs font-black">1</span>
             <span id="fc-name" class="text-lg sm:text-xl font-black">태양</span>
             <span id="fc-badge" class="hidden px-2 py-0.5 rounded border border-black dark:border-zinc-400 text-[11px] font-bold">수정/보완</span>
           </div>
           <button id="fc-check-btn" type="button"
-            class="px-3 py-1.5 rounded-lg border-2 border-black dark:border-zinc-400 text-xs font-bold shrink-0">
+            class="px-3 py-1.5 rounded-lg border-2 border-black dark:border-zinc-400 text-xs font-bold shrink-0 bg-transparent dark:bg-transparent text-black dark:text-zinc-100">
             ☐ 외웠음
           </button>
         </div>
@@ -1568,11 +1570,11 @@ video {
       <!-- 이전 / 다음 네비게이션 -->
       <div class="grid grid-cols-2 gap-3 mt-4">
         <button id="btn-prev" type="button"
-          class="py-3.5 rounded-xl border-2 border-black dark:border-zinc-400 bg-white dark:bg-zinc-900 font-black text-base active:bg-zinc-200 dark:active:bg-zinc-800">
+          class="py-3.5 rounded-xl border-2 border-black dark:border-zinc-400 bg-white dark:bg-zinc-900 font-black text-base active:bg-zinc-200 dark:active:bg-zinc-800 text-black dark:text-zinc-100">
           ← 이전
         </button>
         <button id="btn-next" type="button"
-          class="py-3.5 rounded-xl border-2 border-black dark:border-zinc-300 bg-black text-white dark:bg-zinc-100 dark:text-black font-black text-base active:opacity-80">
+          class="py-3.5 rounded-xl border-2 border-black dark:border-zinc-300 bg-black text-white dark:bg-black dark:text-white font-black text-base active:opacity-80">
           다음 →
         </button>
       </div>
@@ -1587,7 +1589,7 @@ video {
     <!-- 하단 암기 기록 초기화 버튼 -->
     <footer class="mt-10 pt-4 border-t border-zinc-300 dark:border-zinc-800 flex items-center justify-between text-xs text-zinc-500 dark:text-zinc-400">
       <span>모든 진행 상태는 기기에 자동 저장됩니다.</span>
-      <button id="btn-reset" type="button" class="underline font-bold hover:text-black dark:hover:text-white">
+      <button id="btn-reset" type="button" class="underline font-bold hover:text-black dark:hover:text-white bg-transparent dark:bg-transparent dark:text-zinc-100">
         암기 체크 초기화
       </button>
     </footer>
@@ -1600,8 +1602,8 @@ video {
       <h2 class="text-lg font-black mb-2">암기 기록 초기화</h2>
       <p class="text-sm text-zinc-700 dark:text-zinc-300 mb-5">체크한 모든 '외웠음' 기록을 초기화할까요?</p>
       <div class="grid grid-cols-2 gap-2">
-        <button id="modal-cancel" type="button" class="py-2.5 rounded-lg border-2 border-black dark:border-zinc-500 font-bold text-sm">취소</button>
-        <button id="modal-confirm" type="button" class="py-2.5 rounded-lg border-2 border-black dark:border-zinc-300 bg-black text-white dark:bg-zinc-100 dark:text-black font-bold text-sm">초기화</button>
+        <button id="modal-cancel" type="button" class="py-2.5 rounded-lg border-2 border-black dark:border-zinc-500 font-bold text-sm bg-transparent dark:bg-transparent text-black dark:text-zinc-100">취소</button>
+        <button id="modal-confirm" type="button" class="py-2.5 rounded-lg border-2 border-black dark:border-zinc-300 bg-black text-white dark:bg-black dark:text-white font-bold text-sm">초기화</button>
       </div>
     </div>
   </div>
@@ -1877,12 +1879,12 @@ video {
             <!-- 상단: 번호, 별칭, 오타수정 뱃지, 외웠음 체크 -->
             <div class="flex items-center justify-between gap-2 px-4 py-2.5 bg-zinc-100 dark:bg-zinc-800 border-b border-black dark:border-zinc-600">
               <div class="flex flex-wrap items-center gap-2">
-                <span class="px-2 py-0.5 rounded bg-black text-white dark:bg-zinc-200 dark:text-black text-xs font-black">${item.id}</span>
+                <span class="px-2 py-0.5 rounded bg-black text-white dark:bg-black dark:text-white text-xs font-black">${item.id}</span>
                 <span class="font-black text-sm sm:text-base">${item.name}</span>
                 ${item.corrected ? `<span class="px-1.5 py-0.5 rounded border border-black dark:border-zinc-400 text-[10px] sm:text-[11px] font-bold">수정·보완</span>` : ''}
               </div>
               <button type="button" onclick="toggleMemorized(${item.id})"
-                class="px-2.5 py-1 rounded-md border border-black dark:border-zinc-400 text-xs font-bold shrink-0 ${isMemorized ? 'bg-black text-white dark:bg-zinc-200 dark:text-black' : 'bg-white text-black dark:bg-zinc-900 dark:text-zinc-200'}">
+                class="px-2.5 py-1 rounded-md border border-black dark:border-zinc-400 text-xs font-bold shrink-0 ${isMemorized ? 'bg-black text-white dark:bg-black dark:text-white' : 'bg-white text-black dark:bg-zinc-900 dark:text-zinc-200'}">
                 ${isMemorized ? '☑ 외웠음' : '☐ 체크'}
               </button>
             </div>
@@ -1894,7 +1896,7 @@ video {
               </div>
 
               <button type="button" onclick="toggleReveal(${item.id})"
-                class="w-full text-left rounded-lg border-2 ${isRevealed ? 'border-black dark:border-zinc-400 bg-white dark:bg-zinc-950' : 'border-dashed border-black dark:border-zinc-500 bg-zinc-100 dark:bg-zinc-800'} p-3.5 transition-colors">
+                class="w-full text-left rounded-lg border-2 ${isRevealed ? 'border-black dark:border-zinc-400 bg-white dark:bg-zinc-950' : 'border-dashed border-black dark:border-zinc-500 bg-zinc-100 dark:bg-zinc-800'} p-3.5 transition-colors text-black dark:text-zinc-100">
                 ${isRevealed ? `
                   <div class="math-expr text-base sm:text-lg font-bold leading-relaxed">
                     ${item.rhs}
@@ -1956,7 +1958,7 @@ video {
       checkBtn.textContent = isMemorized ? '☑ 외웠음' : '☐ 외웠음';
       checkBtn.className = `px-3 py-1.5 rounded-lg border-2 border-black dark:border-zinc-400 text-xs font-bold shrink-0 ${
         isMemorized
-          ? 'bg-black text-white dark:bg-zinc-100 dark:text-black'
+          ? 'bg-black text-white dark:bg-black dark:text-white'
           : 'bg-white text-black dark:bg-zinc-900 dark:text-zinc-200'
       }`;
       checkBtn.onclick = (e) => {
@@ -1997,13 +1999,13 @@ video {
       if (state.viewMode === 'list') {
         listView.classList.remove('hidden');
         cardView.classList.add('hidden');
-        tabList.className = 'py-3 rounded-xl border-2 border-black dark:border-zinc-300 font-bold text-sm sm:text-base bg-black text-white dark:bg-zinc-100 dark:text-black';
+        tabList.className = 'py-3 rounded-xl border-2 border-black dark:border-zinc-300 font-bold text-sm sm:text-base bg-black text-white dark:bg-black dark:text-white';
         tabCard.className = 'py-3 rounded-xl border-2 border-black dark:border-zinc-600 font-bold text-sm sm:text-base bg-white text-black dark:bg-zinc-900 dark:text-zinc-300';
         renderListView();
       } else {
         listView.classList.add('hidden');
         cardView.classList.remove('hidden');
-        tabCard.className = 'py-3 rounded-xl border-2 border-black dark:border-zinc-300 font-bold text-sm sm:text-base bg-black text-white dark:bg-zinc-100 dark:text-black';
+        tabCard.className = 'py-3 rounded-xl border-2 border-black dark:border-zinc-300 font-bold text-sm sm:text-base bg-black text-white dark:bg-black dark:text-white';
         tabList.className = 'py-3 rounded-xl border-2 border-black dark:border-zinc-600 font-bold text-sm sm:text-base bg-white text-black dark:bg-zinc-900 dark:text-zinc-300';
         renderCardView();
       }
@@ -2012,7 +2014,7 @@ video {
       document.querySelectorAll('.filter-btn').forEach(btn => {
         const isActive = btn.dataset.filter === state.filter;
         btn.className = isActive
-          ? 'filter-btn shrink-0 px-3.5 py-2 rounded-lg border-2 border-black dark:border-zinc-300 text-xs sm:text-sm font-bold bg-black text-white dark:bg-zinc-200 dark:text-black'
+          ? 'filter-btn shrink-0 px-3.5 py-2 rounded-lg border-2 border-black dark:border-zinc-300 text-xs sm:text-sm font-bold bg-black text-white dark:bg-black dark:text-white'
           : 'filter-btn shrink-0 px-3.5 py-2 rounded-lg border-2 border-black dark:border-zinc-600 text-xs sm:text-sm font-bold bg-white text-black dark:bg-zinc-900 dark:text-zinc-300';
       });
     }
