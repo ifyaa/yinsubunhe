@@ -695,6 +695,10 @@ video {
   min-height: 100vh;
 }
 
+.w-\[5\.5rem\] {
+  width: 5.5rem;
+}
+
 .w-full {
   width: 100%;
 }
@@ -1437,6 +1441,12 @@ video {
         </p>
       </div>
       
+      <!-- 글자 크기 버튼 (80% ~ 150%, 누를 때마다 다음 크기) -->
+      <button id="size-toggle" type="button"
+        class="w-[5.5rem] px-3 py-2 rounded-lg border-2 border-black dark:border-zinc-400 bg-white dark:bg-zinc-900 text-black dark:text-white text-xs sm:text-sm font-bold active:scale-95 shrink-0 text-center">
+        글자 100%
+      </button>
+      
       <!-- 라이트(E-Ink) / 다크 모드 토글 버튼 -->
       <button id="theme-toggle" type="button" 
         class="px-3.5 py-2 rounded-lg border-2 border-black dark:border-zinc-400 bg-white dark:bg-zinc-900 text-black dark:text-white text-xs sm:text-sm font-bold active:scale-95 transition-transform flex items-center gap-1.5 shrink-0">
@@ -2088,6 +2098,27 @@ video {
       resetModal.classList.add('hidden');
       render();
     });
+
+    // 글자 크기 (80%~150%, 누를 때마다 다음 단계, 끝나면 80%부터)
+    const SIZE_KEY = 'fm_size_v1';
+    const SIZE_STEPS = [80, 90, 100, 110, 120, 130, 140, 150];
+    function getSize() {
+      let v = 100;
+      try { v = parseInt(localStorage.getItem(SIZE_KEY), 10); } catch (e) {}
+      return SIZE_STEPS.includes(v) ? v : 100;
+    }
+    function applySize() {
+      const pct = getSize();
+      document.documentElement.style.fontSize = (16 * pct / 100) + 'px';
+      document.getElementById('size-toggle').textContent = `글자 ${pct}%`;
+    }
+    document.getElementById('size-toggle').addEventListener('click', () => {
+      const i = SIZE_STEPS.indexOf(getSize());
+      const next = SIZE_STEPS[(i + 1) % SIZE_STEPS.length];
+      try { localStorage.setItem(SIZE_KEY, String(next)); } catch (e) {}
+      applySize();
+    });
+    applySize();
 
     // 초기화 실행
     applyTheme();
